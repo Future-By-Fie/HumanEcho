@@ -125,6 +125,14 @@ Include a mix of text, audio and video story types, but use clearly marked sampl
 - Provide useful empty states and confirmation feedback.
 - Make the primary flows testable without sign-in.
 
+## Explicitly out of scope for this demo
+
+- Do not add healthcare, clinical follow-up, patient monitoring or medical workflows to this first prototype.
+- Do not use real patient information or health data, even for testing.
+- Do not imply that HumanEcho is a medical, diagnostic, triage or clinical decision-support product.
+
+Healthcare follow-up conversations are documented as a possible future application in the product brief only. They require separate discovery, specialist review and a dedicated privacy, security and regulatory design.
+
 ## Technical boundaries
 
 - Build the front end with reusable components and clean, maintainable structure.
