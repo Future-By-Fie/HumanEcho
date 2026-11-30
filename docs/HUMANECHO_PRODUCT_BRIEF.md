@@ -84,6 +84,24 @@ These are product differentiators to validate through user research, not claims 
 - Preserve experience that is difficult to capture in manuals alone.
 - Create a structured record of expertise for colleagues or successors.
 
+
+### Exploratory future track: healthcare follow-up conversations
+
+This is a potential future application of HumanEcho, not part of the original validated product scope and not part of the first consumer-facing demo. It is recorded here so the opportunity is not lost.
+
+HumanEcho's ability to capture a person's own voice, experiences and changes over time could be adapted to support structured follow-up conversations in healthcare. For example, after a consultation or treatment, a patient could answer guided questions in their own words about how they are feeling, what has changed, what is difficult and what questions remain. With the patient's permission, the conversation could be transcribed and organised into a chronological follow-up record for the patient and, where appropriate, their care team.
+
+Potential workflow to explore:
+1. A healthcare professional or care pathway defines an approved set of follow-up questions.
+2. The patient completes a guided voice or text check-in at an agreed time.
+3. The original patient response is retained as the source; any transcript or summary is clearly labelled as AI-assisted.
+4. Changes and patient-reported experiences can be reviewed over time, with the patient able to see what has been captured.
+5. Any sharing with the care team takes place only through an explicitly designed, authorised workflow.
+
+Potential value to investigate: better continuity between appointments, a richer understanding of the patient's own experience between visits, less reliance on memory during a short appointment, and a clearer record of patient-reported progress or concerns.
+
+**Important boundary:** HumanEcho must not be presented as a diagnostic tool, clinical decision-maker, emergency channel or replacement for professional care. A healthcare version would require separate discovery with patients and clinicians, clinical workflow validation, appropriate privacy and security architecture, consent and access controls, data retention rules, and assessment of applicable healthcare and medical-device regulation before any real patient data is processed. Health information is particularly sensitive. This future track must not be enabled merely by reusing the consumer demo.
+
 ## 5. Technical Highlights
 
 HumanEcho does not require a new underlying technology to demonstrate its value. The initial product can combine established capabilities into a coherent, human-centred workflow.
