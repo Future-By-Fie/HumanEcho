@@ -16,6 +16,7 @@ The concept can serve:
 - **Education and knowledge transfer** — experience and skills shared between generations.
 - **Museums, archives and cultural institutions** — first-person stories and local history.
 - **Professional communities and craftspeople** — preserve practical knowledge, methods and lived experience.
+- **Healthcare (exploratory future track)** — potential patient-led follow-up conversations that preserve patient-reported experiences over time; not part of the first demo and subject to separate clinical, privacy, security and regulatory validation.
 
 ## Product principles
 
